@@ -6,7 +6,7 @@ Este proyecto emplea un Arduino UNO R4 WiFi, un acelerómetro LIS3DH de triple e
 - NanoEdge AI Studio
 
 ## Aportes personales
-- Introducción de los gestos mediante el acelerómetro de triple eje en NanoEdge AI Studio
+- Reconocimiento de gestos con el acelerómetro de triple eje en NanoEdge AI Studio
 - Pruebas con el código en Arduino IDE
 - Supervisión de la construcción del proyecto en físico
 
