@@ -4,7 +4,12 @@ Este proyecto emplea un Arduino UNO R4 WiFi, un acelerómetro LIS3DH de triple e
 ## Tecnologías
 - Arduino IDE
 - NanoEdge AI Studio
-  
+
+## Aportes personales
+- Introducción de los gestos mediante el acelerómetro de triple eje en NanoEdge AI Studio
+- Pruebas con el código en Arduino IDE
+- Supervisión de la construcción del proyecto en físico
+
 ## Autor
 Gladis Sofía Castro Muñoz
 [LinkedIn] https://www.linkedin.com/in/gladis-mu%C3%B1oz-88427339b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
